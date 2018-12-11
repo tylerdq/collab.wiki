@@ -1,1 +1,1 @@
-Welcome to the write wiki!
+Welcome to the write wiki! To gain collaborator access to this repository, please add your GitHub username to the Collaborators page.
