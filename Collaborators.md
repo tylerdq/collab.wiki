@@ -7,4 +7,5 @@ This page is for tracking those who have requested collaborator access to this r
 
 
 
-*Please enter your information above this line using the following format:* `- [Firstname Lastname](http://github.com/USERNAME)`
+*Please enter your information above this line using the following format:*  
+`- [Firstname Lastname](http://github.com/USERNAME)`
